@@ -1,8 +1,100 @@
 @import "tailwindcss";
 
+/* ppAgrandir Font Face Declarations */
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-GrandHeavy.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-GrandLight.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-NarrowRegular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: condensed;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandirText-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-ThinItalic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-TightRegular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: ultra-condensed;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-WideBlackItalic.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-stretch: expanded;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ppAgrandir';
+  src: url('/fonts/PPAgrandir-WideLight.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-stretch: expanded;
+  font-display: swap;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  
+  /* Colors - Vault Noir */
+  --color-midnight-black: #0a0a0a;
+  --color-warm-ivory: #faf8f3;
+  --color-deep-bronze: #8b6e4e;
+  --color-platinum: #e8e5e0;
+  --color-carbon-gray: #1a1a1a;
+  --color-emerald-verification: #1a5f4f;
+  --color-sapphire-blockchain: #1e3a5f;
+  --color-ruby-alert: #8b1e1e;
+  --color-amber-glow: #d4a574;
+  --color-pearl-white: #ffffff;
+  --color-text-light: #e8e5e0;
+  --color-text-muted: #666666;
+  --color-text-dark: #0a0a0a;
 }
 
 @theme inline {
@@ -10,6 +102,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-ppagrandir: 'ppAgrandir', sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -20,7 +113,49 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-midnight-black);
+  color: var(--color-warm-ivory);
+  font-family: var(--font-inter), sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animations */
+@keyframes rotate-border {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float-small {
+  0% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-3px) translateX(3px);
+  }
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+}
+
+@keyframes rotate-float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(20px) rotate(360deg);
+  }
+}
+
