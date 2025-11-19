@@ -84,12 +84,12 @@ const page = () => {
                                   <svg className="progress-ring" width="140" height="140">
                                       <defs>
                                           <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                              <stop offset="0%"></stop>
-                                              <stop offset="100%"></stop>
+                                              <stop offset="0%" stopColor="#1A5F4F"></stop>
+                                              <stop offset="100%" stopColor="#2A8F7F"></stop>
                                           </linearGradient>
                                       </defs>
                                       <circle className="progress-ring-circle" cx="70" cy="70" r="62"></circle>
-                                      <circle className="progress-ring-progress" cx="70" cy="70" r="62" stroke-dasharray="389.557" stroke-dashoffset="155.823"></circle>
+                                      <circle className="progress-ring-progress" cx="70" cy="70" r="62" strokeDasharray="389.557" strokeDashoffset="155.823"></circle>
                                   </svg>
                                   <div className="progress-ring-text">
                                       <div className="progress-step">3 of 5</div>
